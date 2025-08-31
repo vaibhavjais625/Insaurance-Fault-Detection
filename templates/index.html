@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Fraud Detection Prediction</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,300italic,400italic,700italic" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body{font-family:Lato,'Helvetica Neue',Helvetica,Arial,sans-serif;background-color:#f8f9fa;}
+        h1,h2,h3,h4,h5,h6{font-family:Lato,'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700;}
+        .title{color:#273582;}
+        .card{box-shadow:0 4px 6px rgba(0,0,0,0.1);border:none;border-radius:10px;}
+        .card-header{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:white;border-radius:10px 10px 0 0;}
+        .btn-primary{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);border:none;border-radius:25px;padding:10px 30px;transition:all 0.3s ease;}
+        .btn-primary:hover{transform:translateY(-2px);box-shadow:0 4px 8px rgba(0,0,0,0.2);}
+        .btn-outline-primary{border:2px solid #667eea;color:#667eea;border-radius:25px;padding:10px 30px;transition:all 0.3s ease;}
+        .btn-outline-primary:hover{background:#667eea;color:white;transform:translateY(-2px);}
+        .file-drop-area{border:2px dashed #667eea;border-radius:10px;padding:40px;text-align:center;transition:all 0.3s ease;cursor:pointer;}
+        .file-drop-area:hover{background-color:#f1f3f4;border-color:#764ba2;}
+        .file-drop-area.highlight{background-color:#e8f0fe;border-color:#1976d2;}
+        .upload-icon{font-size:48px;color:#667eea;margin-bottom:15px;}
+        .result-box{width:100%;margin-left:auto;margin-right:auto;min-height:300px;padding:20px;overflow-y:auto;border-radius:10px;background:white;box-shadow:0 4px 6px rgba(0,0,0,0.1);}
+        #loading{background:rgba(255,255,255,0.9);backdrop-filter:blur(5px);}
+        .loader{border:4px solid #f3f3f3;border-top:4px solid #667eea;border-radius:50%;width:50px;height:50px;animation:spin 1s linear infinite;margin:20% auto;}
+        @keyframes spin{0%{transform:rotate(0deg);}100%{transform:rotate(360deg);}}
+        .prediction-summary{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);color:white;padding:20px;border-radius:10px;margin-bottom:20px;}
+        .prediction-table{margin-top:20px;}
+        .badge-fraud{background-color:#dc3545;}
+        .badge-not-fraud{background-color:#28a745;}
+        .navbar-brand img{height:40px;}
+        .or-divider{display:flex;align-items:center;margin:20px 0;}
+        .or-divider::before,.or-divider::after{content:"";flex:1;border-top:1px solid #dee2e6;}
+        .or-divider span{padding:0 10px;background:#f8f9fa;color:#6c757d;}
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-light bg-light static-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><i class="fas fa-shield-alt mr-2"></i>Fraud Detection System</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-lg-6 mb-4">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-upload mr-2"></i>Upload CSV File</h5>
+                    </div>
+                    <div class="card-body">
+                        <form id="uploadForm" enctype="multipart/form-data">
+                            <div class="file-drop-area" id="fileDropArea">
+                                <div class="upload-icon">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                </div>
+                                <p class="mb-2"><strong>Drag & Drop</strong> your CSV file here or <strong>click to browse</strong></p>
+                                <input type="file" id="csvFileInput" name="csvfile" accept=".csv" style="display:none;">
+                                <small class="text-muted">Only CSV files are supported</small>
+                            </div>
+                            <div id="fileInfo" class="mt-3" style="display:none;">
+                                <div class="alert alert-info">
+                                    <i class="fas fa-file-csv mr-2"></i>
+                                    <span id="fileName"></span>
+                                    <button type="button" class="close" id="removeFile">&times;</button>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block mt-3" id="uploadPredictBtn" disabled>
+                                <i class="fas fa-magic mr-2"></i>Predict Fraud
+                            </button>
+                        </form>
+                        <div class="or-divider">
+                            <span>OR</span>
+                        </div>
+                        <button class="btn btn-outline-primary btn-block" id="defaultfile" data-path="Prediction_Batch_files">
+                            <i class="fas fa-play-circle mr-2"></i>Use Default Dataset
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0"><i class="fas fa-chart-bar mr-2"></i>Prediction Results</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="result-box">
+                            <div class="text-center text-muted" id="initialMessage">
+                                <i class="fas fa-chart-line fa-3x mb-3"></i>
+                                <p>Upload a CSV file or use the default dataset to see fraud detection results</p>
+                            </div>
+                            <div class="json-result"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer bg-light mt-5">
+        <div class="container-fluid">
+            
+        </div>
+    </footer>
+
+    <div id="loading"><div class="loader"></div></div>
+
+    <!-- Bootstrap core JavaScript -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('#loading').hide();
+            
+            // File upload functionality
+            const fileDropArea = document.getElementById('fileDropArea');
+            const fileInput = document.getElementById('csvFileInput');
+            const fileName = document.getElementById('fileName');
+            const fileInfo = document.getElementById('fileInfo');
+            const removeFile = document.getElementById('removeFile');
+            const uploadPredictBtn = document.getElementById('uploadPredictBtn');
+            
+            // Click to browse
+            fileDropArea.addEventListener('click', () => fileInput.click());
+            
+            // Drag and drop
+            fileDropArea.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                fileDropArea.classList.add('highlight');
+            });
+            
+            fileDropArea.addEventListener('dragleave', () => {
+                fileDropArea.classList.remove('highlight');
+            });
+            
+            fileDropArea.addEventListener('drop', (e) => {
+                e.preventDefault();
+                fileDropArea.classList.remove('highlight');
+                const files = e.dataTransfer.files;
+                if (files.length > 0) {
+                    handleFile(files[0]);
+                }
+            });
+            
+            fileInput.addEventListener('change', (e) => {
+                if (e.target.files.length > 0) {
+                    handleFile(e.target.files[0]);
+                }
+            });
+            
+            function handleFile(file) {
+                if (file.type === 'text/csv' || file.name.endsWith('.csv')) {
+                    fileName.textContent = file.name;
+                    fileInfo.style.display = 'block';
+                    uploadPredictBtn.disabled = false;
+                } else {
+                    alert('Please select a CSV file');
+                }
+            }
+            
+            removeFile.addEventListener('click', () => {
+                fileInput.value = '';
+                fileInfo.style.display = 'none';
+                uploadPredictBtn.disabled = true;
+            });
+            
+            // Form submission
+            $('#uploadForm').on('submit', function(e) {
+                e.preventDefault();
+                $('#loading').show();
+                
+                const formData = new FormData();
+                formData.append('file', fileInput.files[0]);
+                
+                $.ajax({
+                    url: "/predict",
+                    type: "POST",
+                    data: formData,
+                    contentType: false,
+                    processData: false,
+                    success: function(response) {
+                        displayResults(response);
+                        $('#loading').hide();
+                    },
+                    error: function(xhr, status, error) {
+                        displayError(xhr.responseText);
+                        $('#loading').hide();
+                    }
+                });
+            });
+            
+            // Default file prediction
+            $("#defaultfile").click(function(e){
+                e.preventDefault();
+                $('#loading').show();
+                var path = $(this).attr("data-path");
+                $.ajax({
+                    url : "/predict",
+                    type: "POST",
+                    contentType: "application/json",
+                    data: JSON.stringify({filepath:path}),
+                    success: function(response){
+                        displayResults(response);
+                        $('#loading').hide();
+                    },
+                    error: function(xhr, status, error) {
+                        displayError(xhr.responseText);
+                        $('#loading').hide();
+                    }
+                });
+            });
+            
+            function displayResults(response) {
+                try {
+                    $('#initialMessage').hide();
+                    
+                    // Parse the response if it's a string representation of dict
+                    var responseText = response;
+                    if (typeof response === 'string') {
+                        responseText = response.replace(/'/g, '"');
+                        responseText = JSON.parse(responseText);
+                    }
+                    
+                    var html = '<div class="prediction-summary">';
+                    html += '<h5><i class="fas fa-check-circle mr-2"></i>' + responseText.message + '</h5>';
+                    html += '<p><i class="fas fa-list-ol mr-2"></i><strong>Total Predictions:</strong> ' + responseText.total_predictions + '</p>';
+                    html += '<p><i class="fas fa-chart-pie mr-2"></i><strong>Prediction Summary:</strong></p>';
+                    html += '<div class="row">';
+                    for (var key in responseText.prediction_counts) {
+                        var label = key === 'Y' ? 'Fraud Cases' : 'Non-Fraud Cases';
+                        var badgeClass = key === 'Y' ? 'badge-fraud' : 'badge-not-fraud';
+                        html += '<div class="col-6"><span class="badge ' + badgeClass + '">' + label + '</span>: ' + responseText.prediction_counts[key] + '</div>';
+                    }
+                    html += '</div></div>';
+                    
+                    html += '<div class="prediction-table">';
+                    html += '<h6><i class="fas fa-table mr-2"></i>First 10 Predictions:</h6>';
+                    html += '<div class="table-responsive">';
+                    html += '<table class="table table-sm table-hover">';
+                    html += '<thead class="thead-light"><tr><th>#</th><th>Prediction</th><th>Status</th></tr></thead>';
+                    html += '<tbody>';
+                    for (var i = 0; i < responseText.preview.length; i++) {
+                        var pred = responseText.preview[i];
+                        var interpretation = pred.Predictions === 'Y' ? 'Fraud' : 'Not Fraud';
+                        var rowClass = pred.Predictions === 'Y' ? 'table-danger' : 'table-success';
+                        var badgeClass = pred.Predictions === 'Y' ? 'badge-fraud' : 'badge-not-fraud';
+                        html += '<tr class="' + rowClass + '">';
+                        html += '<td>' + (i + 1) + '</td>';
+                        html += '<td><span class="badge ' + badgeClass + '">' + pred.Predictions + '</span></td>';
+                        html += '<td>' + interpretation + '</td>';
+                        html += '</tr>';
+                    }
+                    html += '</tbody></table></div>';
+                    
+                    html += '<p class="mt-3"><small><i class="fas fa-download mr-2"></i>Full results saved to: <code>' + responseText.file_path + '</code></small></p>';
+                    
+                    $(".json-result").html(html);
+                } catch (e) {
+                    $(".json-result").html('<div class="alert alert-info" role="alert"><pre>' + response + '</pre></div>');
+                }
+            }
+            
+            function displayError(errorText) {
+                $(".json-result").html('<div class="alert alert-danger" role="alert"><i class="fas fa-exclamation-triangle mr-2"></i>Error Occurred! ' + errorText + '</div>');
+            }
+        });
+    </script>
+</body>
+</html>

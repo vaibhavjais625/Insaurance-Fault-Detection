@@ -1,0 +1,89 @@
+2020-02-15/16:59:42		GoodRaw directory deleted successfully!!!
+2020-02-15/16:59:45		Bad files moved to archive
+2020-02-15/16:59:45		Bad Raw Data Folder Deleted successfully!!
+2020-02-15/17:10:38		GoodRaw directory deleted successfully!!!
+2020-02-15/17:10:38		Bad files moved to archive
+2020-02-15/17:10:38		Bad Raw Data Folder Deleted successfully!!
+2020-02-15/17:35:36		GoodRaw directory deleted successfully!!!
+2020-02-15/17:35:36		Bad files moved to archive
+2020-02-15/17:35:36		Bad Raw Data Folder Deleted successfully!!
+2025-08-15/23:36:09		GoodRaw directory deleted successfully!!!
+2025-08-15/23:36:09		Bad files moved to archive
+2025-08-15/23:36:09		Bad Raw Data Folder Deleted successfully!!
+2025-08-15/23:39:33		GoodRaw directory deleted successfully!!!
+2025-08-15/23:39:33		Bad files moved to archive
+2025-08-15/23:39:33		Bad Raw Data Folder Deleted successfully!!
+2025-08-15/23:40:31		GoodRaw directory deleted successfully!!!
+2025-08-15/23:40:31		Bad files moved to archive
+2025-08-15/23:40:31		Bad Raw Data Folder Deleted successfully!!
+2025-08-15/23:41:56		GoodRaw directory deleted successfully!!!
+2025-08-15/23:41:56		Bad files moved to archive
+2025-08-15/23:41:56		Bad Raw Data Folder Deleted successfully!!
+2025-08-15/23:42:09		GoodRaw directory deleted successfully!!!
+2025-08-15/23:42:09		Bad files moved to archive
+2025-08-15/23:42:09		Bad Raw Data Folder Deleted successfully!!
+2025-08-15/23:43:15		GoodRaw directory deleted successfully!!!
+2025-08-15/23:43:15		Bad files moved to archive
+2025-08-15/23:43:15		Bad Raw Data Folder Deleted successfully!!
+2025-08-15/23:53:59		GoodRaw directory deleted successfully!!!
+2025-08-15/23:53:59		Bad files moved to archive
+2025-08-15/23:53:59		Bad Raw Data Folder Deleted successfully!!
+2025-08-16/00:12:31		GoodRaw directory deleted successfully!!!
+2025-08-16/00:12:31		Bad files moved to archive
+2025-08-16/00:12:31		Bad Raw Data Folder Deleted successfully!!
+2025-08-16/00:12:35		GoodRaw directory deleted successfully!!!
+2025-08-16/00:12:35		Bad files moved to archive
+2025-08-16/00:12:35		Bad Raw Data Folder Deleted successfully!!
+2025-08-16/00:12:40		GoodRaw directory deleted successfully!!!
+2025-08-16/00:12:40		Bad files moved to archive
+2025-08-16/00:12:40		Bad Raw Data Folder Deleted successfully!!
+2025-08-16/00:36:41		BadRaw directory deleted before starting validation!!!
+2025-08-16/00:36:41		GoodRaw directory deleted successfully!!!
+2025-08-16/00:36:43		BadRaw directory deleted before starting validation!!!
+2025-08-16/00:36:43		GoodRaw directory deleted successfully!!!
+2025-08-16/01:02:18		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:02:18		GoodRaw directory deleted successfully!!!
+2025-08-16/01:02:47		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:02:47		GoodRaw directory deleted successfully!!!
+2025-08-16/01:02:48		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:02:48		GoodRaw directory deleted successfully!!!
+2025-08-16/01:02:49		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:02:49		GoodRaw directory deleted successfully!!!
+2025-08-16/01:02:50		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:02:50		GoodRaw directory deleted successfully!!!
+2025-08-16/01:02:51		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:02:51		GoodRaw directory deleted successfully!!!
+2025-08-16/01:07:06		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:07:06		GoodRaw directory deleted successfully!!!
+2025-08-16/01:07:09		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:07:09		GoodRaw directory deleted successfully!!!
+2025-08-16/01:07:10		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:07:10		GoodRaw directory deleted successfully!!!
+2025-08-16/01:07:19		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:07:19		GoodRaw directory deleted successfully!!!
+2025-08-16/01:36:06		BadRaw directory deleted before starting validation!!!
+2025-08-16/01:36:06		GoodRaw directory deleted successfully!!!
+2025-08-16/01:36:07		GoodRaw directory deleted successfully!!!
+2025-08-16/01:36:07		Bad files moved to archive
+2025-08-16/01:36:07		Bad Raw Data Folder Deleted successfully!!
+2025-08-16/01:40:33		GoodRaw directory deleted successfully!!!
+2025-08-16/01:40:33		Bad files moved to archive
+2025-08-16/01:40:33		Bad Raw Data Folder Deleted successfully!!
+2025-08-16/01:40:41		GoodRaw directory deleted successfully!!!
+2025-08-16/01:40:41		Bad files moved to archive
+2025-08-16/01:40:41		Bad Raw Data Folder Deleted successfully!!
+2025-08-16/01:40:46		GoodRaw directory deleted successfully!!!
+2025-08-16/01:40:46		Bad files moved to archive
+2025-08-16/01:40:46		Bad Raw Data Folder Deleted successfully!!
+2025-08-16/01:42:11		GoodRaw directory deleted successfully!!!
+2025-08-16/01:42:11		Bad files moved to archive
+2025-08-16/01:42:11		Bad Raw Data Folder Deleted successfully!!
+2025-08-18/18:47:17		GoodRaw directory deleted successfully!!!
+2025-08-18/18:47:17		Bad files moved to archive
+2025-08-18/18:47:17		Bad Raw Data Folder Deleted successfully!!
+2025-08-18/18:47:40		GoodRaw directory deleted successfully!!!
+2025-08-18/18:47:40		Bad files moved to archive
+2025-08-18/18:47:40		Bad Raw Data Folder Deleted successfully!!
+2025-08-18/18:47:48		GoodRaw directory deleted successfully!!!
+2025-08-18/18:47:48		Bad files moved to archive
+2025-08-18/18:47:48		Bad Raw Data Folder Deleted successfully!!

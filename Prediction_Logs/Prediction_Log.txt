@@ -1,0 +1,866 @@
+2020-02-15/17:34:20		Start of Validation on files for prediction!!
+2020-02-15/17:34:20		Raw Data Validation Complete!!
+2020-02-15/17:34:20		Starting Data Transforamtion!!
+2020-02-15/17:34:21		DataTransformation Completed!!!
+2020-02-15/17:34:21		Creating Prediction_Database and tables on the basis of given schema!!!
+2020-02-15/17:34:25		Table creation Completed!!
+2020-02-15/17:34:25		Insertion of Data into Table started!!!!
+2020-02-15/17:35:36		Insertion in Table completed!!!
+2020-02-15/17:35:36		Deleting Good Data Folder!!!
+2020-02-15/17:35:36		Good_Data folder deleted!!!
+2020-02-15/17:35:36		Moving bad files to Archive and deleting Bad_Data folder!!!
+2020-02-15/17:35:36		Bad files moved to archive!! Bad folder Deleted!!
+2020-02-15/17:35:36		Validation Operation completed!!
+2020-02-15/17:35:36		Extracting csv file from table
+2020-02-15/17:37:04		Start of Prediction
+2020-02-15/17:37:04		Entered the get_data method of the Data_Getter class
+2020-02-15/17:37:04		Data Load Successful.Exited the get_data method of the Data_Getter class
+2020-02-15/17:37:04		Entered the remove_columns method of the Preprocessor class
+2020-02-15/17:37:04		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2020-02-15/17:37:04		Entered the is_null_present method of the Preprocessor class
+2020-02-15/17:37:04		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2020-02-15/17:37:04		Entered the impute_missing_values method of the Preprocessor class
+2020-02-15/17:37:04		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2020-02-15/17:37:07		Entered the encode_categorical_columns method of the Preprocessor class
+2020-02-15/17:37:07		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2020-02-15/17:37:10		Entered the scale_numerical_columns method of the Preprocessor class
+2020-02-15/17:37:20		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2020-02-15/17:37:24		Entered the load_model method of the File_Operation class
+2020-02-15/17:37:24		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2020-02-15/17:37:29		Entered the find_correct_model_file method of the File_Operation class
+2020-02-15/17:37:29		Exited the find_correct_model_file method of the Model_Finder class.
+2020-02-15/17:37:30		Entered the load_model method of the File_Operation class
+2020-02-15/17:37:30		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2020-02-15/17:37:41		End of Prediction
+2020-04-13/15:26:22		Start of Prediction
+2020-04-13/15:26:22		Entered the get_data method of the Data_Getter class
+2020-04-13/15:26:22		Data Load Successful.Exited the get_data method of the Data_Getter class
+2020-04-13/15:26:22		Entered the remove_columns method of the Preprocessor class
+2020-04-13/15:26:22		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2020-04-13/15:26:22		Entered the is_null_present method of the Preprocessor class
+2020-04-13/15:26:22		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2020-04-13/15:26:22		Entered the impute_missing_values method of the Preprocessor class
+2020-04-13/15:26:22		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2020-04-13/15:26:22		Entered the encode_categorical_columns method of the Preprocessor class
+2020-04-13/15:26:22		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2020-04-13/15:26:22		Entered the scale_numerical_columns method of the Preprocessor class
+2020-04-13/15:26:22		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2020-04-13/15:26:22		Entered the load_model method of the File_Operation class
+2020-04-13/15:26:22		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2020-04-13/15:26:22		Entered the find_correct_model_file method of the File_Operation class
+2020-04-13/15:26:22		Exited the find_correct_model_file method of the Model_Finder class.
+2020-04-13/15:26:22		Entered the load_model method of the File_Operation class
+2020-04-13/15:26:22		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2020-04-13/15:26:22		End of Prediction
+2025-08-15/23:36:08		Start of Validation on files for prediction!!
+2025-08-15/23:36:08		Raw Data Validation Complete!!
+2025-08-15/23:36:08		Starting Data Transforamtion!!
+2025-08-15/23:36:08		DataTransformation Completed!!!
+2025-08-15/23:36:08		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-15/23:36:08		Table creation Completed!!
+2025-08-15/23:36:08		Insertion of Data into Table started!!!!
+2025-08-15/23:36:09		Insertion in Table completed!!!
+2025-08-15/23:36:09		Deleting Good Data Folder!!!
+2025-08-15/23:36:09		Good_Data folder deleted!!!
+2025-08-15/23:36:09		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-15/23:36:09		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-15/23:36:09		Validation Operation completed!!
+2025-08-15/23:36:09		Extracting csv file from table
+2025-08-15/23:36:09		Start of Prediction
+2025-08-15/23:36:09		Entered the get_data method of the Data_Getter class
+2025-08-15/23:36:09		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-15/23:36:09		Entered the remove_columns method of the Preprocessor class
+2025-08-15/23:36:09		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-15/23:36:09		Entered the is_null_present method of the Preprocessor class
+2025-08-15/23:36:09		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-15/23:36:09		Entered the impute_missing_values method of the Preprocessor class
+2025-08-15/23:36:09		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-15/23:36:09		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:36:09		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:36:09		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:36:09		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:36:09		Entered the load_model method of the File_Operation class
+2025-08-15/23:36:09		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:36:09		Error occured while running the prediction!! Error:: 'KMeans' object has no attribute '_n_threads'
+2025-08-15/23:39:32		Start of Validation on files for prediction!!
+2025-08-15/23:39:32		Raw Data Validation Complete!!
+2025-08-15/23:39:32		Starting Data Transforamtion!!
+2025-08-15/23:39:32		DataTransformation Completed!!!
+2025-08-15/23:39:32		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-15/23:39:32		Table creation Completed!!
+2025-08-15/23:39:32		Insertion of Data into Table started!!!!
+2025-08-15/23:39:33		Insertion in Table completed!!!
+2025-08-15/23:39:33		Deleting Good Data Folder!!!
+2025-08-15/23:39:33		Good_Data folder deleted!!!
+2025-08-15/23:39:33		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-15/23:39:33		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-15/23:39:33		Validation Operation completed!!
+2025-08-15/23:39:33		Extracting csv file from table
+2025-08-15/23:39:33		Start of Prediction
+2025-08-15/23:39:33		Entered the get_data method of the Data_Getter class
+2025-08-15/23:39:33		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-15/23:39:33		Entered the remove_columns method of the Preprocessor class
+2025-08-15/23:39:33		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-15/23:39:33		Entered the is_null_present method of the Preprocessor class
+2025-08-15/23:39:33		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-15/23:39:33		Entered the impute_missing_values method of the Preprocessor class
+2025-08-15/23:39:33		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-15/23:39:33		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:39:33		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:39:33		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:39:33		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:39:33		Entered the load_model method of the File_Operation class
+2025-08-15/23:39:33		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:39:33		Entered the find_correct_model_file method of the File_Operation class
+2025-08-15/23:39:33		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-15/23:39:33		Entered the load_model method of the File_Operation class
+2025-08-15/23:39:33		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:39:34		Exception occured in load_model method of the Model_Finder class. Exception message:  [23:39:34] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-15/23:39:34		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-15/23:39:34		Error occured while running the prediction!! Error:: 
+2025-08-15/23:40:29		Start of Validation on files for prediction!!
+2025-08-15/23:40:29		Raw Data Validation Complete!!
+2025-08-15/23:40:29		Starting Data Transforamtion!!
+2025-08-15/23:40:29		DataTransformation Completed!!!
+2025-08-15/23:40:29		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-15/23:40:29		Table creation Completed!!
+2025-08-15/23:40:29		Insertion of Data into Table started!!!!
+2025-08-15/23:40:31		Insertion in Table completed!!!
+2025-08-15/23:40:31		Deleting Good Data Folder!!!
+2025-08-15/23:40:31		Good_Data folder deleted!!!
+2025-08-15/23:40:31		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-15/23:40:31		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-15/23:40:31		Validation Operation completed!!
+2025-08-15/23:40:31		Extracting csv file from table
+2025-08-15/23:40:31		Start of Prediction
+2025-08-15/23:40:31		Entered the get_data method of the Data_Getter class
+2025-08-15/23:40:31		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-15/23:40:31		Entered the remove_columns method of the Preprocessor class
+2025-08-15/23:40:31		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-15/23:40:31		Entered the is_null_present method of the Preprocessor class
+2025-08-15/23:40:31		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-15/23:40:31		Entered the impute_missing_values method of the Preprocessor class
+2025-08-15/23:40:31		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-15/23:40:31		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:40:31		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:40:31		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:40:31		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:40:31		Entered the load_model method of the File_Operation class
+2025-08-15/23:40:31		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:40:32		Entered the find_correct_model_file method of the File_Operation class
+2025-08-15/23:40:32		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-15/23:40:32		Entered the load_model method of the File_Operation class
+2025-08-15/23:40:32		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:40:33		Exception occured in load_model method of the Model_Finder class. Exception message:  [23:40:33] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-15/23:40:33		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-15/23:40:33		Error occured while running the prediction!! Error:: 
+2025-08-15/23:41:54		Start of Validation on files for prediction!!
+2025-08-15/23:41:54		Raw Data Validation Complete!!
+2025-08-15/23:41:54		Starting Data Transforamtion!!
+2025-08-15/23:41:54		DataTransformation Completed!!!
+2025-08-15/23:41:54		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-15/23:41:54		Table creation Completed!!
+2025-08-15/23:41:54		Insertion of Data into Table started!!!!
+2025-08-15/23:41:56		Insertion in Table completed!!!
+2025-08-15/23:41:56		Deleting Good Data Folder!!!
+2025-08-15/23:41:56		Good_Data folder deleted!!!
+2025-08-15/23:41:56		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-15/23:41:56		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-15/23:41:56		Validation Operation completed!!
+2025-08-15/23:41:56		Extracting csv file from table
+2025-08-15/23:41:56		Start of Prediction
+2025-08-15/23:41:56		Entered the get_data method of the Data_Getter class
+2025-08-15/23:41:56		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-15/23:41:56		Entered the remove_columns method of the Preprocessor class
+2025-08-15/23:41:56		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-15/23:41:56		Entered the is_null_present method of the Preprocessor class
+2025-08-15/23:41:56		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-15/23:41:56		Entered the impute_missing_values method of the Preprocessor class
+2025-08-15/23:41:56		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-15/23:41:56		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:41:56		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:41:56		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:41:56		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:41:56		Entered the load_model method of the File_Operation class
+2025-08-15/23:41:56		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:41:56		Entered the find_correct_model_file method of the File_Operation class
+2025-08-15/23:41:56		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-15/23:41:56		Entered the load_model method of the File_Operation class
+2025-08-15/23:41:56		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:41:56		Exception occured in load_model method of the Model_Finder class. Exception message:  [23:41:56] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-15/23:41:56		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-15/23:41:56		Error occured while running the prediction!! Error:: 
+2025-08-15/23:42:07		Start of Validation on files for prediction!!
+2025-08-15/23:42:07		Raw Data Validation Complete!!
+2025-08-15/23:42:07		Starting Data Transforamtion!!
+2025-08-15/23:42:07		DataTransformation Completed!!!
+2025-08-15/23:42:07		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-15/23:42:07		Table creation Completed!!
+2025-08-15/23:42:07		Insertion of Data into Table started!!!!
+2025-08-15/23:42:09		Insertion in Table completed!!!
+2025-08-15/23:42:09		Deleting Good Data Folder!!!
+2025-08-15/23:42:09		Good_Data folder deleted!!!
+2025-08-15/23:42:09		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-15/23:42:09		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-15/23:42:09		Validation Operation completed!!
+2025-08-15/23:42:09		Extracting csv file from table
+2025-08-15/23:42:09		Start of Prediction
+2025-08-15/23:42:09		Entered the get_data method of the Data_Getter class
+2025-08-15/23:42:09		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-15/23:42:09		Entered the remove_columns method of the Preprocessor class
+2025-08-15/23:42:09		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-15/23:42:09		Entered the is_null_present method of the Preprocessor class
+2025-08-15/23:42:09		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-15/23:42:09		Entered the impute_missing_values method of the Preprocessor class
+2025-08-15/23:42:09		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-15/23:42:09		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:42:09		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:42:09		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:42:09		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:42:09		Entered the load_model method of the File_Operation class
+2025-08-15/23:42:09		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:42:09		Entered the find_correct_model_file method of the File_Operation class
+2025-08-15/23:42:09		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-15/23:42:09		Entered the load_model method of the File_Operation class
+2025-08-15/23:42:09		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:42:09		Exception occured in load_model method of the Model_Finder class. Exception message:  [23:42:09] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-15/23:42:09		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-15/23:42:09		Error occured while running the prediction!! Error:: 
+2025-08-15/23:43:12		Start of Validation on files for prediction!!
+2025-08-15/23:43:12		Raw Data Validation Complete!!
+2025-08-15/23:43:12		Starting Data Transforamtion!!
+2025-08-15/23:43:12		DataTransformation Completed!!!
+2025-08-15/23:43:12		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-15/23:43:13		Table creation Completed!!
+2025-08-15/23:43:13		Insertion of Data into Table started!!!!
+2025-08-15/23:43:15		Insertion in Table completed!!!
+2025-08-15/23:43:15		Deleting Good Data Folder!!!
+2025-08-15/23:43:15		Good_Data folder deleted!!!
+2025-08-15/23:43:15		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-15/23:43:15		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-15/23:43:15		Validation Operation completed!!
+2025-08-15/23:43:15		Extracting csv file from table
+2025-08-15/23:43:15		Start of Prediction
+2025-08-15/23:43:15		Entered the get_data method of the Data_Getter class
+2025-08-15/23:43:15		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-15/23:43:15		Entered the remove_columns method of the Preprocessor class
+2025-08-15/23:43:15		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-15/23:43:15		Entered the is_null_present method of the Preprocessor class
+2025-08-15/23:43:15		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-15/23:43:15		Entered the impute_missing_values method of the Preprocessor class
+2025-08-15/23:43:15		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-15/23:43:15		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:43:15		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:43:15		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:43:15		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:43:15		Entered the load_model method of the File_Operation class
+2025-08-15/23:43:15		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:43:15		Entered the find_correct_model_file method of the File_Operation class
+2025-08-15/23:43:15		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-15/23:43:15		Entered the load_model method of the File_Operation class
+2025-08-15/23:43:15		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:43:17		Exception occured in load_model method of the Model_Finder class. Exception message:  [23:43:17] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-15/23:43:17		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-15/23:43:17		Error loading model XGBoost0: 
+2025-08-15/23:43:17		Attempting XGBoost model recovery...
+2025-08-15/23:43:17		End of Prediction
+2025-08-15/23:53:57		Start of Validation on files for prediction!!
+2025-08-15/23:53:57		Raw Data Validation Complete!!
+2025-08-15/23:53:57		Starting Data Transforamtion!!
+2025-08-15/23:53:58		DataTransformation Completed!!!
+2025-08-15/23:53:58		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-15/23:53:58		Table creation Completed!!
+2025-08-15/23:53:58		Insertion of Data into Table started!!!!
+2025-08-15/23:53:59		Insertion in Table completed!!!
+2025-08-15/23:53:59		Deleting Good Data Folder!!!
+2025-08-15/23:53:59		Good_Data folder deleted!!!
+2025-08-15/23:53:59		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-15/23:53:59		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-15/23:53:59		Validation Operation completed!!
+2025-08-15/23:53:59		Extracting csv file from table
+2025-08-15/23:54:00		Start of Prediction
+2025-08-15/23:54:00		Entered the get_data method of the Data_Getter class
+2025-08-15/23:54:00		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-15/23:54:00		Entered the remove_columns method of the Preprocessor class
+2025-08-15/23:54:00		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-15/23:54:00		Entered the is_null_present method of the Preprocessor class
+2025-08-15/23:54:00		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-15/23:54:00		Entered the impute_missing_values method of the Preprocessor class
+2025-08-15/23:54:00		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-15/23:54:00		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:54:00		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-15/23:54:00		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:54:00		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-15/23:54:00		Entered the load_model method of the File_Operation class
+2025-08-15/23:54:00		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:54:00		Entered the find_correct_model_file method of the File_Operation class
+2025-08-15/23:54:00		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-15/23:54:00		Entered the load_model method of the File_Operation class
+2025-08-15/23:54:00		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-15/23:54:01		Exception occured in load_model method of the Model_Finder class. Exception message:  [23:54:01] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-15/23:54:01		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-15/23:54:01		Error loading model XGBoost0: 
+2025-08-15/23:54:01		Attempting XGBoost model recovery...
+2025-08-15/23:54:01		End of Prediction
+2025-08-16/00:12:28		Start of Validation on files for prediction!!
+2025-08-16/00:12:28		Raw Data Validation Complete!!
+2025-08-16/00:12:28		Starting Data Transforamtion!!
+2025-08-16/00:12:29		DataTransformation Completed!!!
+2025-08-16/00:12:29		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-16/00:12:29		Table creation Completed!!
+2025-08-16/00:12:29		Insertion of Data into Table started!!!!
+2025-08-16/00:12:31		Insertion in Table completed!!!
+2025-08-16/00:12:31		Deleting Good Data Folder!!!
+2025-08-16/00:12:31		Good_Data folder deleted!!!
+2025-08-16/00:12:31		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-16/00:12:31		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-16/00:12:31		Validation Operation completed!!
+2025-08-16/00:12:31		Extracting csv file from table
+2025-08-16/00:12:31		Start of Prediction
+2025-08-16/00:12:31		Entered the get_data method of the Data_Getter class
+2025-08-16/00:12:31		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-16/00:12:31		Entered the remove_columns method of the Preprocessor class
+2025-08-16/00:12:31		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-16/00:12:31		Entered the is_null_present method of the Preprocessor class
+2025-08-16/00:12:31		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-16/00:12:31		Entered the impute_missing_values method of the Preprocessor class
+2025-08-16/00:12:31		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-16/00:12:31		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-16/00:12:31		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-16/00:12:31		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-16/00:12:31		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-16/00:12:31		Entered the load_model method of the File_Operation class
+2025-08-16/00:12:31		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:31		Entered the find_correct_model_file method of the File_Operation class
+2025-08-16/00:12:31		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-16/00:12:31		Entered the load_model method of the File_Operation class
+2025-08-16/00:12:31		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:32		Exception occured in load_model method of the Model_Finder class. Exception message:  [00:12:32] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-16/00:12:32		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:32		Error loading model XGBoost0: 
+2025-08-16/00:12:32		Attempting XGBoost model recovery...
+2025-08-16/00:12:32		End of Prediction
+2025-08-16/00:12:33		Start of Validation on files for prediction!!
+2025-08-16/00:12:33		Raw Data Validation Complete!!
+2025-08-16/00:12:33		Starting Data Transforamtion!!
+2025-08-16/00:12:33		DataTransformation Completed!!!
+2025-08-16/00:12:33		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-16/00:12:33		Table creation Completed!!
+2025-08-16/00:12:33		Insertion of Data into Table started!!!!
+2025-08-16/00:12:35		Insertion in Table completed!!!
+2025-08-16/00:12:35		Deleting Good Data Folder!!!
+2025-08-16/00:12:35		Good_Data folder deleted!!!
+2025-08-16/00:12:35		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-16/00:12:35		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-16/00:12:35		Validation Operation completed!!
+2025-08-16/00:12:35		Extracting csv file from table
+2025-08-16/00:12:35		Start of Prediction
+2025-08-16/00:12:35		Entered the get_data method of the Data_Getter class
+2025-08-16/00:12:35		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-16/00:12:35		Entered the remove_columns method of the Preprocessor class
+2025-08-16/00:12:35		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-16/00:12:35		Entered the is_null_present method of the Preprocessor class
+2025-08-16/00:12:35		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-16/00:12:35		Entered the impute_missing_values method of the Preprocessor class
+2025-08-16/00:12:35		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-16/00:12:35		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-16/00:12:35		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-16/00:12:35		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-16/00:12:35		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-16/00:12:35		Entered the load_model method of the File_Operation class
+2025-08-16/00:12:35		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:35		Entered the find_correct_model_file method of the File_Operation class
+2025-08-16/00:12:35		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-16/00:12:35		Entered the load_model method of the File_Operation class
+2025-08-16/00:12:35		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:35		Exception occured in load_model method of the Model_Finder class. Exception message:  [00:12:35] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-16/00:12:35		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:35		Error loading model XGBoost0: 
+2025-08-16/00:12:35		Attempting XGBoost model recovery...
+2025-08-16/00:12:35		Entered the find_correct_model_file method of the File_Operation class
+2025-08-16/00:12:35		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-16/00:12:35		Entered the load_model method of the File_Operation class
+2025-08-16/00:12:35		Model File SVM1 loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:35		Error occured while running the prediction!! Error:: 'SVC' object has no attribute '_probA'
+2025-08-16/00:12:38		Start of Validation on files for prediction!!
+2025-08-16/00:12:38		Raw Data Validation Complete!!
+2025-08-16/00:12:38		Starting Data Transforamtion!!
+2025-08-16/00:12:38		DataTransformation Completed!!!
+2025-08-16/00:12:38		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-16/00:12:38		Table creation Completed!!
+2025-08-16/00:12:38		Insertion of Data into Table started!!!!
+2025-08-16/00:12:40		Insertion in Table completed!!!
+2025-08-16/00:12:40		Deleting Good Data Folder!!!
+2025-08-16/00:12:40		Good_Data folder deleted!!!
+2025-08-16/00:12:40		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-16/00:12:40		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-16/00:12:40		Validation Operation completed!!
+2025-08-16/00:12:40		Extracting csv file from table
+2025-08-16/00:12:40		Start of Prediction
+2025-08-16/00:12:40		Entered the get_data method of the Data_Getter class
+2025-08-16/00:12:40		Data Load Successful.Exited the get_data method of the Data_Getter class
+2025-08-16/00:12:40		Entered the remove_columns method of the Preprocessor class
+2025-08-16/00:12:40		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-16/00:12:40		Entered the is_null_present method of the Preprocessor class
+2025-08-16/00:12:40		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-16/00:12:40		Entered the impute_missing_values method of the Preprocessor class
+2025-08-16/00:12:40		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-16/00:12:40		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-16/00:12:40		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-16/00:12:40		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-16/00:12:40		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-16/00:12:40		Entered the load_model method of the File_Operation class
+2025-08-16/00:12:40		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:40		Entered the find_correct_model_file method of the File_Operation class
+2025-08-16/00:12:40		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-16/00:12:40		Entered the load_model method of the File_Operation class
+2025-08-16/00:12:40		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:40		Exception occured in load_model method of the Model_Finder class. Exception message:  [00:12:40] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-16/00:12:40		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-16/00:12:40		Error loading model XGBoost0: 
+2025-08-16/00:12:40		Attempting XGBoost model recovery...
+2025-08-16/00:12:40		End of Prediction
+2025-08-16/00:29:04		Start of Validation on files for prediction!!
+2025-08-16/00:36:41		Start of Validation on files for prediction!!
+2025-08-16/00:36:43		Start of Validation on files for prediction!!
+2025-08-16/01:02:18		Start of Validation on files for prediction!!
+2025-08-16/01:02:47		Start of Validation on files for prediction!!
+2025-08-16/01:02:48		Start of Validation on files for prediction!!
+2025-08-16/01:02:49		Start of Validation on files for prediction!!
+2025-08-16/01:02:50		Start of Validation on files for prediction!!
+2025-08-16/01:02:51		Start of Validation on files for prediction!!
+2025-08-16/01:07:06		Start of Validation on files for prediction!!
+2025-08-16/01:07:09		Start of Validation on files for prediction!!
+2025-08-16/01:07:10		Start of Validation on files for prediction!!
+2025-08-16/01:07:19		Start of Validation on files for prediction!!
+2025-08-16/01:36:06		Start of Validation on files for prediction!!
+2025-08-16/01:36:06		Raw Data Validation Complete!!
+2025-08-16/01:36:06		Starting Data Transforamtion!!
+2025-08-16/01:36:06		DataTransformation Completed!!!
+2025-08-16/01:36:06		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-16/01:36:07		Table creation Completed!!
+2025-08-16/01:36:07		Insertion of Data into Table started!!!!
+2025-08-16/01:36:07		Insertion in Table completed!!!
+2025-08-16/01:36:07		Deleting Good Data Folder!!!
+2025-08-16/01:36:07		Good_Data folder deleted!!!
+2025-08-16/01:36:07		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-16/01:36:07		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-16/01:36:07		Validation Operation completed!!
+2025-08-16/01:36:07		Extracting csv file from table
+2025-08-16/01:36:07		Start of Prediction
+2025-08-16/01:36:07		Entered the get_data method of the Data_Getter class
+2025-08-16/01:36:07		Data Load Successful. Exited the get_data method of the Data_Getter class
+2025-08-16/01:36:07		Entered the remove_columns method of the Preprocessor class
+2025-08-16/01:36:07		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-16/01:36:07		Entered the is_null_present method of the Preprocessor class
+2025-08-16/01:36:07		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-16/01:36:07		Entered the impute_missing_values method of the Preprocessor class
+2025-08-16/01:36:07		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-16/01:36:07		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:36:07		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:36:07		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:36:07		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:36:07		Entered the load_model method of the File_Operation class
+2025-08-16/01:36:07		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:36:07		Entered the find_correct_model_file method of the File_Operation class
+2025-08-16/01:36:07		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-16/01:36:07		Entered the load_model method of the File_Operation class
+2025-08-16/01:36:07		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:36:09		Exception occured in load_model method of the Model_Finder class. Exception message:  [01:36:09] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-16/01:36:09		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-16/01:36:09		Error loading model XGBoost0: 
+2025-08-16/01:36:09		Attempting XGBoost model recovery...
+2025-08-16/01:36:09		End of Prediction
+2025-08-16/01:40:30		Start of Validation on files for prediction!!
+2025-08-16/01:40:30		Raw Data Validation Complete!!
+2025-08-16/01:40:30		Starting Data Transforamtion!!
+2025-08-16/01:40:30		DataTransformation Completed!!!
+2025-08-16/01:40:30		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-16/01:40:30		Table creation Completed!!
+2025-08-16/01:40:30		Insertion of Data into Table started!!!!
+2025-08-16/01:40:33		Insertion in Table completed!!!
+2025-08-16/01:40:33		Deleting Good Data Folder!!!
+2025-08-16/01:40:33		Good_Data folder deleted!!!
+2025-08-16/01:40:33		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-16/01:40:33		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-16/01:40:33		Validation Operation completed!!
+2025-08-16/01:40:33		Extracting csv file from table
+2025-08-16/01:40:33		Start of Prediction
+2025-08-16/01:40:33		Entered the get_data method of the Data_Getter class
+2025-08-16/01:40:33		Data Load Successful. Exited the get_data method of the Data_Getter class
+2025-08-16/01:40:33		Entered the remove_columns method of the Preprocessor class
+2025-08-16/01:40:33		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-16/01:40:33		Entered the is_null_present method of the Preprocessor class
+2025-08-16/01:40:33		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-16/01:40:33		Entered the impute_missing_values method of the Preprocessor class
+2025-08-16/01:40:33		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-16/01:40:33		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:40:33		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:40:33		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:40:33		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:40:33		Entered the load_model method of the File_Operation class
+2025-08-16/01:40:33		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:40:33		Entered the find_correct_model_file method of the File_Operation class
+2025-08-16/01:40:33		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-16/01:40:33		Entered the load_model method of the File_Operation class
+2025-08-16/01:40:33		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:40:33		Exception occured in load_model method of the Model_Finder class. Exception message:  [01:40:33] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-16/01:40:33		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-16/01:40:33		Error loading model XGBoost0: 
+2025-08-16/01:40:33		Attempting XGBoost model recovery...
+2025-08-16/01:40:33		End of Prediction
+2025-08-16/01:40:38		Start of Validation on files for prediction!!
+2025-08-16/01:40:38		Raw Data Validation Complete!!
+2025-08-16/01:40:38		Starting Data Transforamtion!!
+2025-08-16/01:40:38		DataTransformation Completed!!!
+2025-08-16/01:40:38		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-16/01:40:38		Table creation Completed!!
+2025-08-16/01:40:38		Insertion of Data into Table started!!!!
+2025-08-16/01:40:41		Insertion in Table completed!!!
+2025-08-16/01:40:41		Deleting Good Data Folder!!!
+2025-08-16/01:40:41		Good_Data folder deleted!!!
+2025-08-16/01:40:41		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-16/01:40:41		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-16/01:40:41		Validation Operation completed!!
+2025-08-16/01:40:41		Extracting csv file from table
+2025-08-16/01:40:41		Start of Prediction
+2025-08-16/01:40:41		Entered the get_data method of the Data_Getter class
+2025-08-16/01:40:41		Data Load Successful. Exited the get_data method of the Data_Getter class
+2025-08-16/01:40:41		Entered the remove_columns method of the Preprocessor class
+2025-08-16/01:40:41		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-16/01:40:41		Entered the is_null_present method of the Preprocessor class
+2025-08-16/01:40:41		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-16/01:40:41		Entered the impute_missing_values method of the Preprocessor class
+2025-08-16/01:40:41		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-16/01:40:41		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:40:41		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:40:41		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:40:41		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:40:41		Entered the load_model method of the File_Operation class
+2025-08-16/01:40:41		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:40:41		Entered the find_correct_model_file method of the File_Operation class
+2025-08-16/01:40:41		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-16/01:40:41		Entered the load_model method of the File_Operation class
+2025-08-16/01:40:41		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:40:41		Exception occured in load_model method of the Model_Finder class. Exception message:  [01:40:41] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-16/01:40:41		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-16/01:40:41		Error loading model XGBoost0: 
+2025-08-16/01:40:41		Attempting XGBoost model recovery...
+2025-08-16/01:40:41		End of Prediction
+2025-08-16/01:40:44		Start of Validation on files for prediction!!
+2025-08-16/01:40:44		Raw Data Validation Complete!!
+2025-08-16/01:40:44		Starting Data Transforamtion!!
+2025-08-16/01:40:44		DataTransformation Completed!!!
+2025-08-16/01:40:44		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-16/01:40:44		Table creation Completed!!
+2025-08-16/01:40:44		Insertion of Data into Table started!!!!
+2025-08-16/01:40:46		Insertion in Table completed!!!
+2025-08-16/01:40:46		Deleting Good Data Folder!!!
+2025-08-16/01:40:46		Good_Data folder deleted!!!
+2025-08-16/01:40:46		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-16/01:40:46		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-16/01:40:46		Validation Operation completed!!
+2025-08-16/01:40:46		Extracting csv file from table
+2025-08-16/01:40:47		Start of Prediction
+2025-08-16/01:40:47		Entered the get_data method of the Data_Getter class
+2025-08-16/01:40:47		Data Load Successful. Exited the get_data method of the Data_Getter class
+2025-08-16/01:40:47		Entered the remove_columns method of the Preprocessor class
+2025-08-16/01:40:47		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-16/01:40:47		Entered the is_null_present method of the Preprocessor class
+2025-08-16/01:40:47		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-16/01:40:47		Entered the impute_missing_values method of the Preprocessor class
+2025-08-16/01:40:47		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-16/01:40:47		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:40:47		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:40:47		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:40:47		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:40:47		Entered the load_model method of the File_Operation class
+2025-08-16/01:40:47		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:40:47		Entered the find_correct_model_file method of the File_Operation class
+2025-08-16/01:40:47		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-16/01:40:47		Entered the load_model method of the File_Operation class
+2025-08-16/01:40:47		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:40:47		Exception occured in load_model method of the Model_Finder class. Exception message:  [01:40:47] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-16/01:40:47		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-16/01:40:47		Error loading model XGBoost0: 
+2025-08-16/01:40:47		Attempting XGBoost model recovery...
+2025-08-16/01:40:47		End of Prediction
+2025-08-16/01:42:08		Start of Validation on files for prediction!!
+2025-08-16/01:42:09		Raw Data Validation Complete!!
+2025-08-16/01:42:09		Starting Data Transforamtion!!
+2025-08-16/01:42:09		DataTransformation Completed!!!
+2025-08-16/01:42:09		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-16/01:42:09		Table creation Completed!!
+2025-08-16/01:42:09		Insertion of Data into Table started!!!!
+2025-08-16/01:42:11		Insertion in Table completed!!!
+2025-08-16/01:42:11		Deleting Good Data Folder!!!
+2025-08-16/01:42:11		Good_Data folder deleted!!!
+2025-08-16/01:42:11		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-16/01:42:11		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-16/01:42:11		Validation Operation completed!!
+2025-08-16/01:42:11		Extracting csv file from table
+2025-08-16/01:42:11		Start of Prediction
+2025-08-16/01:42:11		Entered the get_data method of the Data_Getter class
+2025-08-16/01:42:11		Data Load Successful. Exited the get_data method of the Data_Getter class
+2025-08-16/01:42:11		Entered the remove_columns method of the Preprocessor class
+2025-08-16/01:42:11		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-16/01:42:11		Entered the is_null_present method of the Preprocessor class
+2025-08-16/01:42:11		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-16/01:42:11		Entered the impute_missing_values method of the Preprocessor class
+2025-08-16/01:42:11		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-16/01:42:11		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:42:11		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-16/01:42:11		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:42:11		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-16/01:42:11		Entered the load_model method of the File_Operation class
+2025-08-16/01:42:11		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:42:11		Entered the find_correct_model_file method of the File_Operation class
+2025-08-16/01:42:11		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-16/01:42:11		Entered the load_model method of the File_Operation class
+2025-08-16/01:42:11		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-16/01:42:11		Exception occured in load_model method of the Model_Finder class. Exception message:  [01:42:11] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-16/01:42:11		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-16/01:42:11		Error loading model XGBoost0: 
+2025-08-16/01:42:11		Attempting XGBoost model recovery...
+2025-08-16/01:42:11		End of Prediction
+2025-08-18/18:47:09		Start of Validation on files for prediction!!
+2025-08-18/18:47:10		Raw Data Validation Complete!!
+2025-08-18/18:47:10		Starting Data Transforamtion!!
+2025-08-18/18:47:10		DataTransformation Completed!!!
+2025-08-18/18:47:10		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-18/18:47:11		Table creation Completed!!
+2025-08-18/18:47:11		Insertion of Data into Table started!!!!
+2025-08-18/18:47:17		Insertion in Table completed!!!
+2025-08-18/18:47:17		Deleting Good Data Folder!!!
+2025-08-18/18:47:17		Good_Data folder deleted!!!
+2025-08-18/18:47:17		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-18/18:47:17		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-18/18:47:17		Validation Operation completed!!
+2025-08-18/18:47:17		Extracting csv file from table
+2025-08-18/18:47:17		Start of Prediction
+2025-08-18/18:47:17		Entered the get_data method of the Data_Getter class
+2025-08-18/18:47:17		Data Load Successful. Exited the get_data method of the Data_Getter class
+2025-08-18/18:47:17		Entered the remove_columns method of the Preprocessor class
+2025-08-18/18:47:17		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-18/18:47:17		Entered the is_null_present method of the Preprocessor class
+2025-08-18/18:47:17		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-18/18:47:17		Entered the impute_missing_values method of the Preprocessor class
+2025-08-18/18:47:17		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-18/18:47:17		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-18/18:47:17		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-18/18:47:17		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-18/18:47:17		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-18/18:47:17		Entered the load_model method of the File_Operation class
+2025-08-18/18:47:17		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:17		Entered the find_correct_model_file method of the File_Operation class
+2025-08-18/18:47:17		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-18/18:47:17		Entered the load_model method of the File_Operation class
+2025-08-18/18:47:17		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:19		Exception occured in load_model method of the Model_Finder class. Exception message:  [18:47:19] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-18/18:47:19		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:19		Error loading model XGBoost0: 
+2025-08-18/18:47:19		Attempting XGBoost model recovery...
+2025-08-18/18:47:19		Entered the find_correct_model_file method of the File_Operation class
+2025-08-18/18:47:19		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-18/18:47:19		Entered the load_model method of the File_Operation class
+2025-08-18/18:47:19		Model File SVM1 loaded. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:19		Error occured while running the prediction!! Error:: 'SVC' object has no attribute '_probA'
+2025-08-18/18:47:32		Start of Validation on files for prediction!!
+2025-08-18/18:47:32		Raw Data Validation Complete!!
+2025-08-18/18:47:32		Starting Data Transforamtion!!
+2025-08-18/18:47:32		DataTransformation Completed!!!
+2025-08-18/18:47:32		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-18/18:47:33		Table creation Completed!!
+2025-08-18/18:47:33		Insertion of Data into Table started!!!!
+2025-08-18/18:47:40		Insertion in Table completed!!!
+2025-08-18/18:47:40		Deleting Good Data Folder!!!
+2025-08-18/18:47:40		Good_Data folder deleted!!!
+2025-08-18/18:47:40		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-18/18:47:40		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-18/18:47:40		Validation Operation completed!!
+2025-08-18/18:47:40		Extracting csv file from table
+2025-08-18/18:47:40		Start of Prediction
+2025-08-18/18:47:40		Entered the get_data method of the Data_Getter class
+2025-08-18/18:47:40		Data Load Successful. Exited the get_data method of the Data_Getter class
+2025-08-18/18:47:40		Entered the remove_columns method of the Preprocessor class
+2025-08-18/18:47:40		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-18/18:47:40		Entered the is_null_present method of the Preprocessor class
+2025-08-18/18:47:40		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-18/18:47:40		Entered the impute_missing_values method of the Preprocessor class
+2025-08-18/18:47:40		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-18/18:47:40		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-18/18:47:40		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-18/18:47:40		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-18/18:47:40		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-18/18:47:40		Entered the load_model method of the File_Operation class
+2025-08-18/18:47:40		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:40		Entered the find_correct_model_file method of the File_Operation class
+2025-08-18/18:47:40		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-18/18:47:40		Entered the load_model method of the File_Operation class
+2025-08-18/18:47:40		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:40		Exception occured in load_model method of the Model_Finder class. Exception message:  [18:47:40] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-18/18:47:40		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:40		Error loading model XGBoost0: 
+2025-08-18/18:47:40		Attempting XGBoost model recovery...
+2025-08-18/18:47:40		Entered the find_correct_model_file method of the File_Operation class
+2025-08-18/18:47:40		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-18/18:47:40		Entered the load_model method of the File_Operation class
+2025-08-18/18:47:40		Model File SVM1 loaded. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:40		Error occured while running the prediction!! Error:: 'SVC' object has no attribute '_probA'
+2025-08-18/18:47:42		Start of Validation on files for prediction!!
+2025-08-18/18:47:42		Raw Data Validation Complete!!
+2025-08-18/18:47:42		Starting Data Transforamtion!!
+2025-08-18/18:47:42		DataTransformation Completed!!!
+2025-08-18/18:47:42		Creating Prediction_Database and tables on the basis of given schema!!!
+2025-08-18/18:47:43		Table creation Completed!!
+2025-08-18/18:47:43		Insertion of Data into Table started!!!!
+2025-08-18/18:47:48		Insertion in Table completed!!!
+2025-08-18/18:47:48		Deleting Good Data Folder!!!
+2025-08-18/18:47:48		Good_Data folder deleted!!!
+2025-08-18/18:47:48		Moving bad files to Archive and deleting Bad_Data folder!!!
+2025-08-18/18:47:48		Bad files moved to archive!! Bad folder Deleted!!
+2025-08-18/18:47:48		Validation Operation completed!!
+2025-08-18/18:47:48		Extracting csv file from table
+2025-08-18/18:47:48		Start of Prediction
+2025-08-18/18:47:48		Entered the get_data method of the Data_Getter class
+2025-08-18/18:47:48		Data Load Successful. Exited the get_data method of the Data_Getter class
+2025-08-18/18:47:48		Entered the remove_columns method of the Preprocessor class
+2025-08-18/18:47:48		Column removal Successful.Exited the remove_columns method of the Preprocessor class
+2025-08-18/18:47:48		Entered the is_null_present method of the Preprocessor class
+2025-08-18/18:47:48		Finding missing values is a success.Data written to the null values file. Exited the is_null_present method of the Preprocessor class
+2025-08-18/18:47:48		Entered the impute_missing_values method of the Preprocessor class
+2025-08-18/18:47:48		Imputing missing values Successful. Exited the impute_missing_values method of the Preprocessor class
+2025-08-18/18:47:48		Entered the encode_categorical_columns method of the Preprocessor class
+2025-08-18/18:47:48		encoding for categorical values successful. Exited the encode_categorical_columns method of the Preprocessor class
+2025-08-18/18:47:48		Entered the scale_numerical_columns method of the Preprocessor class
+2025-08-18/18:47:48		scaling for numerical values successful. Exited the scale_numerical_columns method of the Preprocessor class
+2025-08-18/18:47:48		Entered the load_model method of the File_Operation class
+2025-08-18/18:47:48		Model File KMeans loaded. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:48		Entered the find_correct_model_file method of the File_Operation class
+2025-08-18/18:47:48		Exited the find_correct_model_file method of the Model_Finder class.
+2025-08-18/18:47:48		Entered the load_model method of the File_Operation class
+2025-08-18/18:47:48		Model File XGBoost0 loaded. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:48		Exception occured in load_model method of the Model_Finder class. Exception message:  [18:47:48] C:\actions-runner\_work\xgboost\xgboost\src\learner.cc:1185: Check failed: header == serialisation_header_: If you are loading a serialized model (like pickle in Python, RDS in R) or
+configuration generated by an older version of XGBoost, please export the model by calling
+`Booster.save_model` from that version first, then load it back in current version. See:
+
+    https://xgboost.readthedocs.io/en/stable/tutorials/saving_model.html
+
+for more details about differences between saving model and serializing.
+
+2025-08-18/18:47:48		Model File XGBoost0 could not be saved. Exited the load_model method of the Model_Finder class
+2025-08-18/18:47:48		Error loading model XGBoost0: 
+2025-08-18/18:47:48		Attempting XGBoost model recovery...
+2025-08-18/18:47:48		End of Prediction
